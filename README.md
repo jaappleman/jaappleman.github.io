@@ -162,6 +162,77 @@ and academic deadlines.
 
 **Development Status:** Active development
 
+
+### Opportunity Engine
+
+**Web Application | Professional Development Platform**
+
+*Turn Potential into Momentum.*
+
+![Opportunity Engine Homepage](images/oe-home.webp)
+
+Opportunity Engine is an independent, student-centered
+professional development platform designed to connect students
+with educational and career advancement opportunities.
+
+Inspired by my collegiate leadership experience, the project
+addresses financial, geographical, informational, and scheduling
+barriers to professional development.
+
+#### Technology Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Node.js
+- Turbopack
+- Browser Local Storage
+- Git and GitHub
+
+#### Implemented Systems
+
+- Opportunity Radar with search and filtering
+- Events calendar and chronological timeline
+- Individual opportunity briefings
+- Event countdowns and registration lifecycle indicators
+- Intelligence Dashboard and record completeness assessments
+- Administrative opportunity creation and editing
+- Verification workflows and verification history
+- Discovery source tracking
+- Featured opportunity listings
+- Browser-based data persistence
+- Responsive interface design
+
+#### Development Roadmap
+
+- Persistent database integration
+- Server-side architecture
+- Administrator authentication
+- Spreadsheet importing
+- Scout: AI-assisted opportunity discovery
+- Registrar: AI-assisted verification
+- Sentinel: Automated opportunity monitoring
+- Educational and professional development resources
+- Professional networking and project collaboration
+- Student portfolio showcases
+
+#### Development Status
+
+Active development | Pre-release
+
+The project maintains separate `main` and `dev` branches
+to support incremental development and stable releases.
+
+Current screenshots contain demonstration and test records.
+
+Opportunity Engine is an independent initiative inspired by
+my NSCS leadership experience and is not an official NSCS
+chapter project.
+
+[View Project Repository](https://github.com/jaappleman/opportunityengine)
+
+**Development Status:** Active development
 ---
 
 ## Portfolio Design

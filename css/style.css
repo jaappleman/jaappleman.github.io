@@ -582,3 +582,78 @@ h4 {
         animation: none !important
     }
 }
+
+/* ==================== DEVELOPER BANNER ==================== */
+
+.developer-banner {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #0c0c0e;
+    border-bottom: 2px solid #ff791f;
+    box-shadow: 0 12px 40px rgba(255, 121, 31, 0.08);
+}
+
+    .developer-banner img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-width: 1920px;
+        margin: 0 auto;
+    }
+
+/* ==================== BANNER RESPONSIVENESS ==================== */
+
+@media (max-width: 620px) {
+    .developer-banner {
+        border-bottom-width: 1px;
+    }
+
+        .developer-banner img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+}
+
+.hero {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+@media (max-width: 620px) {
+    .hero {
+        padding-top: 2.5rem;
+        padding-bottom: 3rem;
+    }
+}
+
+
+/* ==================== PROJECT GALLERY CAPTIONS ==================== */
+
+.project-gallery a {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+}
+
+.project-gallery span {
+    display: block;
+    padding: 0.75rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-align: center;
+}
+
+.project-gallery a:hover span {
+    color: var(--accent);
+}
+
+.project-gallery img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+}
