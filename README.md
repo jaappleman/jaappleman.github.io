@@ -1,177 +1,361 @@
-# Student Developer Portfolio Starter
 
-This repository contains the starter files for your GitHub Pages portfolio.
+# Joshua Appleman | Developer Portfolio
 
-Your goal is to replace the placeholder content with a professional introduction, project evidence, development reflections, and working links.
+> **Build. Simulate. Create.**
+>
+> Chaos Coordinator | Simulation Engineering | Software Development
 
-## Required Files
+![Portfolio](https://img.shields.io/badge/Portfolio-Live-FF791F)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/Hosted_on-GitHub_Pages-181717?logo=github)
 
-Do not delete or rename these files unless your instructor tells you to do so:
+## Overview
+
+Welcome to my professional developer portfolio.
+
+This website showcases my academic journey, software development
+projects, technical competencies, professional experience, and
+continued growth as a simulation engineering student.
+
+The portfolio was developed using HTML and CSS and deployed through
+GitHub Pages. Its visual identity combines dark graphite surfaces,
+modern typography, and vivid orange accents to reflect my interest
+in software engineering, systems design, and creative development.
+
+**Published Portfolio:**  
+https://jaappleman.github.io
+
+---
+
+## About Me
+
+I am pursuing a Bachelor of Science in Simulation Engineering at
+Full Sail University, with an expected graduation date of July 2028
+and a current GPA of 4.0.
+
+My interests include software engineering, object-oriented
+programming, interconnected simulation systems, systems architecture,
+and creative problem-solving.
+
+My professional background includes municipal systems administration,
+workflow development, regulatory compliance, process improvement,
+customer relations, and operational leadership.
+
+I am particularly interested in developing software where individual
+components interact to produce complex, meaningful behavior.
+
+### Academic and Professional Development
+
+- Bachelor of Science in Simulation Engineering, Full Sail University
+- Current GPA: 4.0
+- Expected graduation: July 2028
+- Vice President of Professional Development, Full Sail University NSCS
+- NSLS Foundations of Leadership certification
+- NSLS Advanced Leadership certification
+- ICC Certified Residential Building Inspector
+- Ambition In Motion mentorship participant
+
+### Professional Affiliations
+
+- National Society of Collegiate Scholars (NSCS)
+- National Society of Leadership and Success (NSLS)
+- Institute of Electrical and Electronics Engineers (IEEE)
+- IEEE Computer Society
+- American Society for Engineering Education (ASEE)
+- National Training & Simulation Association (NTSA)
+
+---
+
+## Technical Competencies
+
+| Category | Technologies and Skills |
+|---|---|
+| Programming | C++, HTML5, CSS3 |
+| Development Tools | Microsoft Visual Studio, Git, GitHub |
+| Software Engineering | Object-oriented programming, encapsulation, inheritance, polymorphism |
+| Memory Management | Pointers, references, smart pointers, dynamic memory |
+| Systems Design | Simulation mechanics, resource management, interconnected systems |
+| Software Quality | Debugging, refactoring, input validation, regression testing |
+| Documentation | Markdown, Obsidian, technical documentation, changelogs |
+| Professional Tools | Bluebeam Revu, permitting systems, workflow administration |
+| Audio | Audacity |
+
+---
+
+## Featured Project
+
+### anomaly//containment
+
+**C++ Console-Based Management Simulation**
+
+*Order through understanding.*
+
+![anomaly//containment](images/titlebannerASCII.png)
+
+anomaly//containment is a facility management simulation combining
+strategic resource management, anomalous phenomena, personnel
+management, field operations, and atmospheric storytelling.
+
+Players assume the role of Facility Director within C.H.A.O.S.
+(Containment, Hazard Assessment, Observation and Security), an
+organization responsible for investigating and containing phenomena
+that defy conventional explanation.
+
+### Project Highlights
+
+| System | Scope |
+|---|---:|
+| Master Anomaly Catalog | 101 entries |
+| Field Operations | 20 missions |
+| Personnel Specializations | 6 |
+| Constructible Departments | 10 |
+| Facility Upgrade Categories | 4 |
+| Infrastructure Upgrade Levels | 12 total |
+| Random Operational Events | 10 |
+| Operations Guide | 9 pages |
+
+### Key Features
+
+- Interconnected facility resource and containment systems
+- Specialized personnel recruitment and management
+- Facility upgrades and department construction
+- Field operations with dynamic mission outcomes
+- Anomaly discovery, acquisition, and research
+- Random operational events and emergency broadcasts
+- Restricted communications and narrative discoveries
+- Custom ASCII artwork and integrated audio
+- Color-coded console interface
+- Persistent menus and validated user input
+- Interactive C.H.A.O.S. Operations Guide
+- Automated regression testing and scenario simulations
+
+### Development Approach
+
+The project emphasizes modular architecture, separation of
+responsibilities, object-oriented design, and incremental
+development.
+
+One of the primary development challenges has been managing
+dependencies and shared state across multiple interacting systems
+without compromising existing functionality.
+
+I addressed these challenges through targeted refactoring,
+specialized classes, smart pointer ownership, input validation,
+automated testing, and live gameplay verification.
+
+### Development Reflection
+
+Developing anomaly//containment has strengthened my understanding
+of software architecture, memory management, debugging,
+polymorphism, and the importance of maintainable code.
+
+It has also provided practical experience balancing ambitious
+creative objectives with technical requirements, project scope,
+and academic deadlines.
+
+### Project Resources
+
+- [Source Code and Documentation](https://github.com/jaappleman/anomaly-containment)
+- [Gameplay Demonstration](https://youtu.be/ZRbLVl4Y8x4)
+
+**Development Status:** Active development
+
+---
+
+## Portfolio Design
+
+The portfolio was designed to provide a cohesive professional
+identity while remaining accessible, responsive, and easy to
+maintain.
+
+### Design Principles
+
+- Modern, minimalist presentation
+- Dark industrial visual identity
+- High-contrast orange accents
+- Clear typographic hierarchy
+- Responsive desktop and mobile layouts
+- Accessible navigation and keyboard focus
+- Subtle interactive transitions
+- Consistent professional branding
+- No external frameworks or JavaScript dependencies
+
+### Color Palette
+
+| Color | Hexadecimal | Purpose |
+|---|---|---|
+| Obsidian | `#0C0C0E` | Primary background |
+| Graphite | `#17171B` | Secondary surfaces |
+| Steel | `#242429` | Supporting surfaces |
+| Signal Orange | `#FF791F` | Primary accent |
+| Amber | `#FFB067` | Secondary accent |
+| Platinum | `#F4F4F5` | Primary typography |
+
+---
+
+## Portfolio Sections
+
+| Section | Purpose |
+|---|---|
+| Home | Professional introduction and primary navigation |
+| About | Developer background and technical competencies |
+| Projects | Featured software development projects |
+| Contact | Professional profiles and development resources |
+| Résumé | Academic qualifications and professional experience |
+
+---
+
+## Repository Structure
 
 ```text
-index.html
-css/style.css
-images/
-assets/
+jaappleman.github.io/
+│
+├── index.html
+├── README.md
+│
+├── css/
+│   └── style.css
+│
+├── images/
+│   ├── Joshua_Appleman_headshot.jpg
+│   └── titlebannerASCII.png
+│
+└── assets/
+    └── Joshua_Appleman_Resume.pdf
 ```
 
-## Before You Begin
+### File Responsibilities
 
-1. Create a new public repository named exactly:
+| File or Directory | Responsibility |
+|---|---|
+| `index.html` | Website structure and portfolio content |
+| `css/style.css` | Visual identity, responsive layouts, and styling |
+| `images/` | Portfolio imagery and project screenshots |
+| `assets/` | Résumé and supporting documents |
+| `README.md` | Repository overview and documentation |
 
-   ```text
-   yourusername.github.io
-   ```
+---
 
-2. Add these starter files to that repository.
-3. Replace `yourusername` with your actual GitHub username.
-4. Commit and push your work.
-5. Open the repository on GitHub.
-6. Go to **Settings → Pages**.
-7. Under **Build and deployment**, choose:
+## Local Development
 
-   ```text
-   Source: Deploy from a branch
-   Branch: main
-   Folder: /(root)
-   ```
+Clone the repository:
 
-8. Save your settings.
-9. Visit:
-
-   ```text
-   https://yourusername.github.io
-   ```
-
-It may take a few minutes for a newly published site to appear.
-
-## Required Portfolio Content
-
-### Home Section
-
-- Your name or professional display name
-- A short professional introduction
-- A link to your résumé
-- A clear button or link to your projects
-
-### About Section
-
-- Your developer story
-- Languages you use
-- Tools you use
-- Your current development focus
-- Your professional or career goals
-
-### Project Section
-
-Each featured project must include:
-
-- Project title
-- Project screenshot
-- Brief project overview
-- At least three key features
-- Languages and tools used
-- A development challenge
-- How you solved or approached the challenge
-- What you learned
-- Repository link
-- Demo video link
-
-### Contact Section
-
-Include professional contact methods such as:
-
-- GitHub profile
-- LinkedIn profile
-- Professional email
-
-Do not publish your home address, personal phone number, student ID, passwords, API keys, or other private information.
-
-## How to Replace an Image
-
-1. Add your image to the `images` folder.
-2. Use a clear filename without spaces, such as:
-
-   ```text
-   project-screenshot.png
-   ```
-
-3. Update the image path in `index.html`:
-
-   ```html
-   <img src="images/project-screenshot.png" alt="Screenshot of my project">
-   ```
-
-Always write useful alternative text that describes the image.
-
-## How to Add Your Résumé
-
-1. Export your résumé as a PDF.
-2. Name it:
-
-   ```text
-   student-resume.pdf
-   ```
-
-3. Place it inside the `assets` folder.
-4. Confirm that the résumé button works on the published site.
-
-## How to Add Another Project
-
-Find one complete block that begins with:
-
-```html
-<article class="project-card">
+```bash
+git clone https://github.com/jaappleman/jaappleman.github.io.git
 ```
 
-Copy the entire block through its closing:
+Navigate to the repository:
 
-```html
-</article>
+```bash
+cd jaappleman.github.io
 ```
 
-Paste it below the existing project card and replace all placeholder content.
+Open `index.html` in a web browser to preview the portfolio.
 
-## GitHub Workflow
+No additional dependencies, package installations, build tools,
+or external frameworks are required.
 
-Complete portfolio updates on your development branch.
+---
+
+## Deployment
+
+The portfolio is hosted using GitHub Pages.
+
+### Deployment Configuration
 
 ```text
-dev branch
-→ edit portfolio files
-→ commit meaningful changes
-→ push dev
-→ create pull request from dev to main
-→ review changes
-→ merge pull request
-→ verify the published website
+Hosting Platform: GitHub Pages
+Deployment Source: Deploy from a branch
+Branch: main
+Directory: /(root)
 ```
 
-Do not edit the published `main` branch directly unless your instructor specifically allows it.
-
-## Submission Checklist
-
-Before submitting, confirm that:
-
-- [ ] The published GitHub Pages URL works.
-- [ ] Your name appears on the site.
-- [ ] No placeholder text remains.
-- [ ] No placeholder images remain.
-- [ ] Your résumé link works.
-- [ ] Every navigation link works.
-- [ ] Every project has a screenshot.
-- [ ] Every repository link works.
-- [ ] Every demo link works.
-- [ ] Your site is readable on both desktop and mobile.
-- [ ] You removed private information.
-- [ ] Your latest changes were merged into `main`.
-- [ ] Your published site reflects the latest version.
-
-## What to Submit
+### Development Workflow
 
 ```text
-Published portfolio URL:
-Portfolio repository URL:
-Project repository URL:
-Demo video URL:
+Development Branch
+        ↓
+Implement Changes
+        ↓
+Review and Test Locally
+        ↓
+Commit and Push
+        ↓
+Create Pull Request
+        ↓
+Review and Merge into Main
+        ↓
+GitHub Pages Deployment
+        ↓
+Verify Published Website
 ```
+
+Changes merged into the main branch are published through
+GitHub Pages.
+
+---
+
+## Continued Development
+
+This portfolio is intended to evolve alongside my academic
+and professional development.
+
+Future improvements may include:
+
+- Additional software engineering projects
+- Expanded technical case studies
+- Development journals and milestone reflections
+- Software architecture diagrams
+- Technical demonstration videos
+- Downloadable application releases
+- Additional professional certifications
+- Expanded simulation engineering competencies
+
+---
+
+## Professional Resources
+
+| Resource | Link |
+|---|---|
+| Portfolio | [Visit Portfolio](https://jaappleman.github.io) |
+| GitHub | [View GitHub Profile](https://github.com/jaappleman) |
+| LinkedIn | [View LinkedIn Profile](https://www.linkedin.com/in/appleman) |
+| Résumé | [View Professional Résumé](assets/Joshua_Appleman_Resume.pdf) |
+| Featured Project | [anomaly//containment](https://github.com/jaappleman/anomaly-containment) |
+| Gameplay Demo | [Watch on YouTube](https://youtu.be/ZRbLVl4Y8x4) |
+
+---
+
+## Academic Context
+
+This portfolio was initially developed as part of the
+Project and Portfolio I course at Full Sail University.
+
+It demonstrates the application of programming fundamentals,
+software development practices, technical documentation,
+professional presentation, and version control.
+
+The website serves as both an academic deliverable and an
+ongoing professional development resource.
+
+---
+
+## Author
+
+**Joshua Appleman**
+
+Simulation Engineering Student  
+Software Developer  
+Chaos Coordinator
+
+Full Sail University  
+Bachelor of Science in Simulation Engineering  
+Expected Graduation: July 2028
+
+---
+
+© 2026 Joshua Appleman.
+
+**Build. Simulate. Create.**
