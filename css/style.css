@@ -385,9 +385,13 @@ h4 {
 }
 
 .project-card {
+    position: relative;
     display: grid;
-    grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr);
-    overflow: hidden
+    grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+    overflow: hidden;
+    /* Reserve space for the hover labels. */
+    padding-top: 3rem;
+    padding-bottom: 3rem;
 }
 
 .project-visual {
@@ -405,26 +409,6 @@ h4 {
         width: 100%;
         object-fit: contain
     }
-
-.project-status {
-    position: absolute;
-    top: 1.25rem;
-    left: 1.25rem;
-    border: 1px solid #80502e;
-    background: #241a14;
-    color: var(--accent-light);
-    border-radius: 6px;
-    padding: .35rem .7rem;
-    font: .72rem var(--mono)
-}
-
-.visual-caption {
-    position: absolute;
-    bottom: 1.25rem;
-    left: 1.25rem;
-    color: var(--muted);
-    font-size: .7rem
-}
 
 .project-content {
     padding: clamp(1.5rem,3vw,2.5rem)
@@ -628,37 +612,11 @@ h4 {
     }
 }
 
+/* ==========================================================
+   FEATURED PROJECT SCREENSHOT GALLERIES
+   ========================================================== */
 
-/* ==================== PROJECT GALLERY CAPTIONS ==================== */
-
-.project-gallery a {
-    display: flex;
-    flex-direction: column;
-    text-decoration: none;
-}
-
-.project-gallery span {
-    display: block;
-    padding: 0.75rem;
-    border-top: 1px solid var(--border);
-    color: var(--muted);
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-align: center;
-}
-
-.project-gallery a:hover span {
-    color: var(--accent);
-}
-
-.project-gallery img {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: contain;
-}
-
-/* ==================== OPPORTUNITY ENGINE SCREENSHOTS ==================== */
+/* Left-hand screenshot column */
 
 .project-screenshots {
     min-width: 0;
@@ -669,57 +627,157 @@ h4 {
     padding: 1rem;
 }
 
-    .project-screenshots .project-gallery {
-        display: flex;
-        flex-direction: column;
-        gap: 1rem;
-    }
+/* Shared gallery layout */
 
-    .project-screenshots a {
+.project-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 0;
+}
+
+    /* Screenshot containers */
+
+    .project-gallery a,
+    .project-home-preview {
         display: flex;
         flex-direction: column;
         text-decoration: none;
         overflow: hidden;
         border: 1px solid var(--border);
         border-radius: 8px;
+        transition: border-color .25s ease;
     }
 
-    .project-screenshots img {
-        width: 100%;
-        height: auto;
-        aspect-ratio: auto;
-        object-fit: contain;
-    }
+        /* Screenshot images */
 
-.project-home-preview span {
-    padding: .75rem;
-    border-top: 1px solid var(--border);
-    color: var(--muted);
-    font-size: .75rem;
-    font-weight: 600;
-    text-align: center;
+        .project-gallery img,
+        .project-home-preview img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: auto;
+            object-fit: contain;
+        }
+
+        /* Screenshot captions */
+
+        .project-gallery span,
+        .project-home-preview span {
+            display: block;
+            padding: .75rem;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: .75rem;
+            font-weight: 600;
+            letter-spacing: .04em;
+            text-align: center;
+            transition: color .25s ease;
+        }
+
+        /* Screenshot hover effects */
+
+        .project-gallery a:hover,
+        .project-home-preview:hover {
+            border-color: #80502e;
+        }
+
+            .project-gallery a:hover span,
+            .project-home-preview:hover span {
+                color: var(--accent);
+            }
+
+/* Right-hand screenshot gallery spacing */
+
+.project-content .project-gallery {
+    margin-top: 1rem;
+    margin-bottom: 1.75rem;
 }
 
-.project-screenshots a:hover span {
-    color: var(--accent);
-}
-
-.opportunity-engine .project-status {
-    position: static;
-    display: inline-block;
-}
+/* Responsive screenshot column */
 
 @media (max-width: 850px) {
+
     .project-screenshots {
         border-bottom: 1px solid var(--border);
     }
 }
 
-/* Featured project hover effect */
+/* ==========================================================
+   FEATURED PROJECT HOVER EFFECTS
+   ========================================================== */
 
-.project-card:hover {
+/* Project card border and movement */
+
+.project-card:hover,
+.project-card:focus-within {
     border-color: #80502e;
     transform: translateY(-3px);
+}
+
+/* Shared project hover labels */
+
+.project-hover-status,
+.project-hover-caption {
+    position: absolute;
+    z-index: 10;
+    padding: .35rem .7rem;
+    border: 1px solid #80502e;
+    border-radius: 6px;
+    background: #241a14;
+    color: var(--accent-light);
+    font-family: var(--mono);
+    font-size: .72rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity .25s ease, visibility .25s ease, transform .25s ease;
+}
+
+/* Upper-left development status */
+
+.project-hover-status {
+    top: 1rem;
+    left: 1rem;
+    text-transform: uppercase;
+    transform: translateY(-5px);
+}
+
+/* Lower-right featured project identifier */
+
+.project-hover-caption {
+    bottom: 1rem;
+    right: 1rem;
+    transform: translateY(5px);
+}
+
+/* Reveal labels on hover or keyboard focus */
+
+.project-card:hover .project-hover-status,
+.project-card:hover .project-hover-caption,
+.project-card:focus-within .project-hover-status,
+.project-card:focus-within .project-hover-caption {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Display labels on touchscreen devices */
+
+@media (hover: none) {
+
+    .project-hover-status,
+    .project-hover-caption {
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+    }
+
+    .project-card:hover {
+        transform: none;
+    }
 }
 
 /* Disabled project buttons */
