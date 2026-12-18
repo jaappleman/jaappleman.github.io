@@ -829,3 +829,32 @@ h4 {
         grid-template-columns: 1fr;
     }
 }
+
+/* ============================================================
+   ANOMALY AND CHARACTER ARTWORK GALLERY
+   ============================================================ */
+
+.anomaly-artwork-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 12px;
+}
+
+.anomaly-artwork-gallery a {
+    min-width: 0;
+}
+
+.anomaly-artwork-gallery img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ==================== MOBILE ARTWORK LAYOUT ==================== */
+
+@media (max-width: 480px) {
+    .anomaly-artwork-gallery {
+        grid-template-columns: 1fr;
+    }
+}
