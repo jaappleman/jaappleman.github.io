@@ -120,7 +120,7 @@ architecture, data-driven systems, deeper simulation mechanics,
 and expanded narrative experiences.
 
 **Development Status:** Course Build Complete | Active Independent Development
-
+ 
 ### Project Highlights
 
 | System | Scope |
