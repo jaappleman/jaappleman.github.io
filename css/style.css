@@ -6,6 +6,7 @@
     --muted: #b1b1ba;
     --accent: #ff791f;
     --accent-light: #ffb067;
+    --success: #55cf87;
     --border: #303037;
     --max-width: 1160px;
     --mono: Consolas,'Courier New',monospace;
@@ -353,20 +354,20 @@ h4 {
     overflow: hidden
 }
 
-    .info-card::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 1.7rem;
-        width: 38px;
-        height: 2px;
-        background: var(--accent)
-    }
+.info-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 1.7rem;
+    width: 38px;
+    height: 2px;
+    background: var(--accent)
+}
 
-    .info-card:hover {
-        border-color: #80502e;
-        transform: translateY(-3px)
-    }
+.info-card:hover {
+    border-color: #80502e;
+    transform: translateY(-3px)
+}
 
 .card-index {
     display: block;
@@ -405,19 +406,19 @@ h4 {
     border-right: 1px solid var(--border)
 }
 
-    .project-visual img {
-        width: 100%;
-        object-fit: contain
-    }
+.project-visual img {
+    width: 100%;
+    object-fit: contain
+}
 
 .project-content {
     padding: clamp(1.5rem,3vw,2.5rem)
 }
 
-    .project-content h3 {
-        font-size: clamp(1.6rem,3vw,2.2rem);
-        overflow-wrap: anywhere
-    }
+.project-content h3 {
+    font-size: clamp(1.6rem,3vw,2.2rem);
+    overflow-wrap: anywhere
+}
 
 .project-stats {
     display: grid;
@@ -428,17 +429,17 @@ h4 {
     gap: .7rem
 }
 
-    .project-stats strong {
-        display: block;
-        color: var(--accent);
-        font-size: 1.8rem;
-        line-height: 1.2
-    }
+.project-stats strong {
+    display: block;
+    color: var(--accent);
+    font-size: 1.8rem;
+    line-height: 1.2
+}
 
-    .project-stats span {
-        font-size: .75rem;
-        color: var(--muted)
-    }
+.project-stats span {
+    font-size: .75rem;
+    color: var(--muted)
+}
 
 .project-content ul {
     padding-left: 1.2rem;
@@ -827,5 +828,538 @@ h4 {
 @media (max-width: 480px) {
     .project-gallery.mobile-gallery {
         grid-template-columns: 1fr;
+    }
+}
+
+/* ============================================================
+   ANOMALY CONTAINMENT VISUAL SHOWCASE
+   ============================================================ */
+
+/* ==================== Screenshot Containers ==================== */
+
+.anomaly-containment .project-gallery > a,
+.anomaly-containment .project-home-preview {
+    border-radius: 10px;
+    background: var(--background);
+}
+
+    /* ==================== Screenshot Captions ==================== */
+
+    .anomaly-containment .project-gallery > a > span,
+    .anomaly-containment .project-home-preview > span {
+        padding: .85rem .75rem;
+        font-size: .8rem;
+        font-weight: 500;
+        line-height: 1.5;
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+/* ==================== Artwork Gallery ==================== */
+
+.anomaly-containment .anomaly-artwork-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+    gap: .85rem;
+    margin-top: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+    /* ==================== Artwork Containers ==================== */
+
+    .anomaly-containment .anomaly-artwork-gallery > a {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        height: 100%;
+    }
+
+    /* ==================== Artwork Images ==================== */
+
+    .anomaly-containment .anomaly-artwork-gallery img {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        background: var(--background);
+    }
+
+    /* ==================== Artwork Captions ==================== */
+
+    .anomaly-containment .anomaly-artwork-gallery > a > span {
+        display: flex;
+        flex: 1;
+        align-items: center;
+        justify-content: center;
+        padding: .75rem .5rem;
+        font-size: .75rem;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+/* ==================== Keyboard Navigation ==================== */
+
+.anomaly-containment .project-gallery > a:focus-visible,
+.anomaly-containment .project-home-preview:focus-visible {
+    outline: 2px solid var(--accent-light);
+    outline-offset: 3px;
+    border-color: var(--accent);
+}
+
+/* ==================== Responsive Artwork Layout ==================== */
+
+@media (max-width: 480px) {
+
+    .anomaly-containment .anomaly-artwork-gallery {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .anomaly-containment .project-gallery > a > span,
+    .anomaly-containment .project-home-preview > span {
+        font-size: .75rem;
+    }
+}
+
+/* ============================================================
+   AUTOMATED DIAGNOSTICS AND SOFTWARE QUALITY
+   ============================================================ */
+
+/* ==================== Diagnostic Panel ==================== */
+
+.anomaly-containment .diagnostic-panel {
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    margin: 1.25rem 0;
+    font-family: var(--mono);
+}
+
+    /* ==================== Diagnostic Heading ==================== */
+
+    .anomaly-containment .diagnostic-panel .diagnostic-heading {
+        color: var(--muted);
+        font-size: .8rem;
+        font-weight: 600;
+        letter-spacing: .06em;
+        line-height: 1.5;
+        margin: 0;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid var(--border);
+    }
+
+/* ==================== Diagnostic Grid ==================== */
+
+.anomaly-containment .diagnostic-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 1rem;
+    padding: 1.5rem 0;
+}
+
+/* ==================== Diagnostic Statistics ==================== */
+
+.anomaly-containment .diagnostic-stat {
+    display: flex;
+    flex-direction: column;
+    gap: .35rem;
+    min-width: 0;
+}
+
+    .anomaly-containment .diagnostic-stat strong {
+        display: block;
+        color: var(--accent);
+        font-size: clamp(1.4rem, 2.5vw, 2rem);
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+        line-height: 1.2;
+    }
+
+    .anomaly-containment .diagnostic-stat span {
+        color: var(--muted);
+        font-size: .8rem;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+/* ==================== Successful Verification ==================== */
+
+.anomaly-containment .diagnostic-success strong {
+    color: var(--success);
+}
+
+/* ==================== Overall Diagnostic Result ==================== */
+
+.anomaly-containment .diagnostic-panel .diagnostic-result {
+    color: var(--success);
+    font-size: .85rem;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: .03em;
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+    margin: 0;
+}
+
+/* ==================== Responsive Diagnostics ==================== */
+
+@media (max-width: 480px) {
+
+    .anomaly-containment .diagnostic-panel {
+        padding: 1rem;
+    }
+
+    .anomaly-containment .diagnostic-grid {
+        gap: 1.25rem .75rem;
+    }
+
+    .anomaly-containment .diagnostic-stat strong {
+        font-size: 1.4rem;
+    }
+
+    .anomaly-containment .diagnostic-stat span {
+        font-size: .75rem;
+    }
+
+    .anomaly-containment .diagnostic-panel .diagnostic-result {
+        font-size: .75rem;
+    }
+}
+
+/* ============================================================
+   ANOMALY CONTAINMENT PROJECT STATISTICS
+   ============================================================ */
+
+/* ==================== Statistics Grid ==================== */
+
+.anomaly-containment .project-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .75rem;
+    margin: 1.5rem 0;
+    padding: 1.25rem 0;
+}
+
+    /* ==================== Individual Statistic Cards ==================== */
+
+    .anomaly-containment .project-stats > div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: .5rem;
+        min-width: 0;
+        padding: 1rem .5rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        text-align: center;
+    }
+
+    /* ==================== Numerical Values ==================== */
+
+    .anomaly-containment .project-stats strong {
+        color: var(--accent);
+        font-size: clamp(1.5rem, 2.5vw, 2rem);
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+        line-height: 1.2;
+    }
+
+    /* ==================== Statistic Labels ==================== */
+
+    .anomaly-containment .project-stats span {
+        display: block;
+        color: var(--muted);
+        font-size: .75rem;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+    }
+
+/* ==================== Responsive Statistics ==================== */
+
+@media (max-width: 480px) {
+
+    .anomaly-containment .project-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: .6rem;
+    }
+
+        .anomaly-containment .project-stats > div {
+            padding: .85rem .5rem;
+        }
+
+        .anomaly-containment .project-stats strong {
+            font-size: 1.5rem;
+        }
+
+        .anomaly-containment .project-stats > div:last-child {
+            grid-column: 1 / -1;
+        }
+}
+
+/* ============================================================
+   ANOMALY CONTAINMENT TYPOGRAPHY AND SECTION SPACING
+   ============================================================ */
+
+/* ==================== Section Headings ==================== */
+
+.anomaly-containment .project-content > h4,
+.anomaly-containment .project-screenshots > h4 {
+    color: var(--text);
+    font-size: 1.1rem;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: .015em;
+    margin: 2rem 0 1rem;
+    padding-left: .75rem;
+    border-left: 3px solid var(--accent);
+}
+
+/* ==================== Paragraph Typography ==================== */
+
+.anomaly-containment .project-content > p,
+.anomaly-containment .project-screenshots > p {
+    line-height: 1.75;
+    margin-bottom: 1rem;
+}
+
+/* ==================== Technical and Feature Lists ==================== */
+
+.anomaly-containment .project-content > ul {
+    padding-left: 1.25rem;
+    margin: 0 0 1.5rem;
+}
+
+.anomaly-containment .project-content > ul > li {
+    line-height: 1.65;
+    margin-bottom: .65rem;
+}
+
+.anomaly-containment .project-content > ul > li:last-child {
+    margin-bottom: 0;
+}
+
+/* ==================== Technical Emphasis ==================== */
+
+.anomaly-containment .project-content > ul > li > strong,
+.anomaly-containment .project-content > p > strong {
+    color: var(--text);
+    font-weight: 600;
+}
+
+/* ==================== Development Notes ==================== */
+
+.anomaly-containment .project-content > .development-note,
+.anomaly-containment .project-screenshots > .development-note {
+    color: var(--muted);
+    font-size: .8rem;
+    line-height: 1.65;
+    margin: 1rem 0;
+    padding: .85rem 1rem;
+    background: var(--surface);
+    border-left: 2px solid var(--border);
+    border-radius: 0 6px 6px 0;
+}
+
+/* ==================== Responsive Typography ==================== */
+
+@media (max-width: 480px) {
+
+    .anomaly-containment .project-content > h4,
+    .anomaly-containment .project-screenshots > h4 {
+        font-size: 1rem;
+        margin-top: 1.5rem;
+    }
+
+    .anomaly-containment .project-content > ul > li {
+        margin-bottom: .55rem;
+    }
+}
+
+/* ============================================================
+   ANOMALY CONTAINMENT RESPONSIVE LAYOUT
+   ============================================================ */
+
+/* ==================== Layout Overflow Protection ==================== */
+
+.anomaly-containment .project-content,
+.anomaly-containment .project-screenshots {
+    min-width: 0;
+}
+
+.anomaly-containment .project-content {
+    overflow-wrap: anywhere;
+}
+
+/* ==================== Tablet and Mobile Layout ==================== */
+
+@media (max-width: 850px) {
+
+    .project-card.anomaly-containment {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .anomaly-containment .project-content {
+        padding: 1.75rem;
+    }
+
+    .anomaly-containment .project-screenshots {
+        padding: 1.25rem;
+    }
+
+    .anomaly-containment .project-gallery {
+        min-width: 0;
+    }
+}
+
+/* ==================== Mobile Layout ==================== */
+
+@media (max-width: 600px) {
+
+    .anomaly-containment .project-content {
+        padding: 1.25rem;
+    }
+
+    .anomaly-containment .project-screenshots {
+        padding: .85rem;
+    }
+
+    .anomaly-containment .project-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: .75rem;
+    }
+
+        .anomaly-containment .project-links .button {
+            flex: 1 1 100%;
+            text-align: center;
+            justify-content: center;
+        }
+
+    .anomaly-containment .project-hover-status,
+    .anomaly-containment .project-hover-caption {
+        max-width: calc(100% - 2rem);
+        font-size: .65rem;
+        letter-spacing: .04em;
+        overflow-wrap: anywhere;
+    }
+}
+
+/* ==================== Small Mobile Layout ==================== */
+
+@media (max-width: 480px) {
+
+    .anomaly-containment .project-content {
+        padding: 1rem;
+    }
+
+    .anomaly-containment .project-screenshots {
+        padding: .75rem;
+    }
+
+    .anomaly-containment .diagnostic-stat strong {
+        font-size: clamp(1rem, 5vw, 1.4rem);
+    }
+}
+
+/* ============================================================
+   ANOMALY CONTAINMENT FUTURE DEVELOPMENT ROADMAP
+   ============================================================ */
+
+/* ==================== Full-Width Roadmap ==================== */
+
+.anomaly-containment > .project-roadmap {
+    grid-column: 1 / -1;
+    min-width: 0;
+    margin: 1rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+/* ==================== Roadmap Heading ==================== */
+
+.anomaly-containment .project-roadmap > h4 {
+    color: var(--text);
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: .015em;
+    margin: 0 0 1rem;
+    padding-left: .75rem;
+    border-left: 3px solid var(--accent);
+}
+
+/* ==================== Roadmap Introduction ==================== */
+
+.anomaly-containment .project-roadmap > p {
+    line-height: 1.75;
+    margin: 0 0 1.25rem;
+}
+
+/* ==================== Roadmap Objectives ==================== */
+
+.anomaly-containment .project-roadmap > ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0;
+}
+
+    /* ==================== Individual Objective Cards ==================== */
+
+    .anomaly-containment .project-roadmap > ul > li {
+        min-width: 0;
+        padding: 1rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        line-height: 1.65;
+        overflow-wrap: anywhere;
+    }
+
+        /* ==================== Objective Titles ==================== */
+
+        .anomaly-containment .project-roadmap > ul > li > strong {
+            display: block;
+            color: var(--accent-light);
+            font-weight: 600;
+            margin-bottom: .4rem;
+        }
+
+/* ==================== Roadmap Development Note ==================== */
+
+.anomaly-containment .project-roadmap > .development-note {
+    color: var(--muted);
+    font-size: .8rem;
+    line-height: 1.65;
+    margin: 1.25rem 0 0;
+    padding: .85rem 1rem;
+    background: var(--surface);
+    border-left: 2px solid var(--border);
+    border-radius: 0 6px 6px 0;
+}
+
+/* ==================== Responsive Roadmap ==================== */
+
+@media (max-width: 600px) {
+
+    .anomaly-containment > .project-roadmap {
+        margin: .75rem;
+        padding: 1rem;
+    }
+
+    .anomaly-containment .project-roadmap > h4 {
+        font-size: 1.1rem;
+    }
+
+    .anomaly-containment .project-roadmap > ul {
+        grid-template-columns: minmax(0, 1fr);
+        gap: .75rem;
     }
 }
