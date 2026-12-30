@@ -488,7 +488,9 @@ catalog documentation.
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
-![Opportunity Engine Homepage](images/oe-home.webp)
+![Opportunity Engine production homepage, December 30 2026](images/oe-production/home.webp)
+
+*Production screenshot captured December 30, 2026.*
 
 Opportunity Engine is an independent, student-centered
 professional development platform designed to connect students
@@ -500,70 +502,56 @@ barriers to professional development.
 
 #### Technology Stack
 
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-- Node.js
-- Turbopack
-- Browser Local Storage
+- Next.js, React, TypeScript, Tailwind CSS, Node.js
+- PostgreSQL and Supabase
 - Git and GitHub
+- Structured runtime validation, controlled migrations, and acceptance testing
 
-#### Implemented Systems
+#### Production Live Catalog
 
-- Opportunity Radar with search and filtering
-- Events calendar and chronological timeline
-- Individual opportunity briefings
-- Event countdowns and registration lifecycle indicators
-- Intelligence Dashboard and record completeness assessments
-- Administrative opportunity creation and editing
-- Verification workflows and verification history
-- Discovery source tracking
-- Featured opportunity listings
-- Browser-based data persistence
-- Responsive interface design
+The initial demonstration-record prototype evolved into a production
+Live Catalog on December 28, 2026. The public platform offers opportunity
+discovery, event/calendar views, Radar search, and individual briefings
+using real curated records.
 
-#### Development Roadmap
+The catalog uses a read-only public API, persistent database storage,
+and controlled owner-managed publication. Record verification,
+authorization, and public visibility are separate responsibilities.
 
-- Persistent database integration
-- Server-side architecture
-- Administrator authentication
-- Spreadsheet importing
-- Scout: AI-assisted opportunity discovery
-- Registrar: AI-assisted verification
-- Sentinel: Automated opportunity monitoring
-- Educational and professional development resources
-- Professional networking and project collaboration
-- Student portfolio showcases
+#### My Engine and Development Roadmap
+
+My Engine is the account and personalization workstream. The approved
+design includes saved opportunities, self-reported registration and
+participation, optional academic profile, preferences, calendar,
+privacy controls, and explainable recommendations. These features
+remain in development and are not presented as production-ready.
+
+March 31, 2027 is a proposed version 1.0 release-readiness target,
+subject to acceptance, integration, and security review.
 
 #### Development Status
 
-**Initial Public Deployment Complete | Active Pre-Release Development**
+**Production Live Catalog | Active Development**
 
-Opportunity Engine has successfully completed its initial
-public deployment and is accessible through its dedicated
-domain.
+The case study includes six production screenshots captured December 30, 2026, alongside the historical prototype gallery. Prototype screenshots may contain demonstration records; production metrics are dated snapshots. Visit the public platform for the current experience. The application source repository
+is private and is not linked from this portfolio.
 
-The project maintains separate `main` and `dev` branches
-to support incremental development, controlled integration,
-and stable public deployments.
-
-The current public build establishes the foundation for
-continued platform development, expanded opportunity
-discovery, administrative capabilities, and future
-professional development resources.
-
-Current screenshots may contain demonstration and test records.
-
-Opportunity Engine is an independent initiative inspired by
-my NSCS leadership experience and is not an official NSCS
-chapter project.
+Opportunity Engine is a creation of Kinetic Orchard and an independent
+initiative inspired by professional development leadership experience,
+not an official NSCS chapter project.
 
 #### Project Resources
 
 - [Visit Opportunity Engine](https://opportunityengine.ai)
-- [Source Code and Documentation](https://github.com/jaappleman/opportunityengine)
-- [Professional Portfolio Showcase](https://jaappleman.github.io)
+- [Opportunity Engine Case Study](projects/opportunity-engine/index.html)
+
+### Kinetic Orchard Technologies
+
+Kinetic Orchard is the independent founding initiative behind Opportunity Engine and the planned Living Orchard experience. The portfolio includes the founding website, identity and ecosystem architecture case study, including its Development Pulse and Development Observatory. The site is live; My Engine and the Orchard experience retain their separate development statuses.
+
+- [Visit Kinetic Orchard](https://kineticorchard.com)
+- [Kinetic Orchard Case Study](projects/kinetic-orchard/index.html)
+- [The Living Orchard & Genesis Engine](projects/living-orchard/index.html)
 
 ---
 ## Portfolio Design
@@ -602,67 +590,46 @@ maintain.
 
 ## Portfolio Sections
 
-| Section | Purpose |
+| Page | Purpose |
 |---|---|
-| Home | Professional introduction and primary navigation |
-| About | Developer background and technical competencies |
-| Projects | Featured software development projects |
-| Contact | Professional profiles and development resources |
-| Résumé | Academic qualifications and professional experience |
-
----
+| [Home](index.html) | Concise professional introduction and featured work |
+| [About](about/index.html) | Developer background and technical competencies |
+| [Projects](projects/index.html) | Project directory and individual case studies |
+| [Leadership](leadership/index.html) | Leadership, service, and executive certification project |
+| [Credentials](credentials/index.html) | Education, certifications, and academic recognition |
+| [Contact](index.html#contact) | Professional profiles and development resources |
+| [Résumé](assets/Joshua_Appleman_Resume.pdf) | Existing résumé (review separately for current information) |
 
 ## Repository Structure
 
 ```text
 jaappleman.github.io/
-│
 ├── index.html
-├── README.md
-│
+├── about/index.html
+├── projects/
+│   ├── index.html
+│   ├── opportunity-engine/index.html
+│   ├── anomaly-containment/index.html
+│   ├── kinetic-orchard/index.html
+│   └── living-orchard/index.html
+├── leadership/index.html
+├── credentials/index.html
 ├── css/
-│   └── style.css
-│
-├── images/
-│   ├── Joshua_Appleman_headshot.jpg
-│   ├── titlebannerASCII.png
-│   │
-│   ├── anomaly-containment/
-│   │   ├── ac-title.webp
-│   │   ├── ac-main-interface.webp
-│   │   ├── ac-campaign-restoration.webp
-│   │   ├── ac-daily-operations.webp
-│   │   ├── ac-personnel.webp
-│   │   ├── ac-upgrades.webp
-│   │   ├── ac-departments.webp
-│   │   ├── ac-technology.webp
-│   │   ├── ac-mission-board.webp
-│   │   ├── ac-mission-results.webp
-│   │   ├── ac-anomaly-management.webp
-│   │   ├── ac-operations-guide.webp
-│   │   ├── ac-hidden-console.webp
-│   │   ├── ac-diagnostics.webp
-│   │   ├── ac-ax000.webp
-│   │   ├── ac-anomaly-016.webp
-│   │   ├── ac-anomaly-029.webp
-│   │   └── ac-anomaly-077.webp
-│   │
-│   └── ... Additional portfolio and project assets
-│
-└── assets/
-    └── Joshua_Appleman_Resume.pdf
+│   ├── style.css
+│   └── portfolio-pages.css
+├── images/ (existing portfolio and project artwork)
+│   ├── brand/ (approved project identity and concept artwork)
+│   ├── oe-production/ (dated production screenshots)
+│   └── ko-production/ (dated founding website screenshots)
+├── assets/ (existing résumé and supporting documents)
+└── README.md
 ```
 
-### File Responsibilities
-
-| File or Directory | Responsibility |
-|---|---|
-| `index.html` | Website structure and portfolio content |
-| `css/style.css` | Visual identity, responsive layouts, accessibility, and project-specific styling |
-| `images/` | Portfolio imagery, branding, and project screenshots |
-| `images/anomaly-containment/` | Optimized WebP screenshots and ASCII artwork visualizations |
-| `assets/` | Résumé and supporting documents |
-| `README.md` | Repository overview, technical documentation, and project showcases |
+The original stylesheet maintains the portfolio's visual identity.
+The multi-page extension, `css/portfolio-pages.css`, adds shared
+project cards, case study layouts, and responsive navigation. Pages
+use relative paths and can be served from the repository root without
+a build step or JavaScript dependencies.
 
 ---
 
@@ -738,7 +705,7 @@ Future improvements may include:
 - Software architecture diagrams
 - Technical demonstration videos
 - Downloadable application releases
-- Additional professional certifications
+- Additional professional certifications and confirmed achievement updates
 - Expanded simulation engineering competencies
 
 ---
@@ -754,7 +721,6 @@ Future improvements may include:
 | anomaly//containment | [View Project Repository](https://github.com/jaappleman/anomaly-containment) |
 | Final Build Demonstration | [Watch on YouTube](https://youtu.be/CmwSSFP7Jqc) |
 | Opportunity Engine | [Visit Live Application](https://opportunityengine.ai) |
-| Opportunity Engine Repository | [View Project Repository](https://github.com/jaappleman/opportunityengine) |
 
 ---
 
