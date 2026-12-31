@@ -488,9 +488,9 @@ catalog documentation.
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
-![Opportunity Engine production homepage, December 30 2026](images/oe-production/home.webp)
+![Opportunity Engine release-candidate homepage, December 30 2026](images/oe-release-candidate/oe-home.png)
 
-*Production screenshot captured December 30, 2026.*
+*Accepted local release candidate captured December 30, 2026; not a production deployment at the time of capture.*
 
 Opportunity Engine is an independent, student-centered
 professional development platform designed to connect students
@@ -533,7 +533,7 @@ subject to acceptance, integration, and security review.
 
 **Production Live Catalog | Active Development**
 
-The case study includes six production screenshots captured December 30, 2026, alongside the historical prototype gallery. Prototype screenshots may contain demonstration records; production metrics are dated snapshots. Visit the public platform for the current experience. The application source repository
+The case study includes eleven December 30, 2026 release-candidate captures, six earlier production screenshots, and the historical prototype gallery. The modernization aligns cinematic artwork, Event Circuit and Radar discovery, Development Pulse, and the public roadmap. Invited discovery testing is targeted for January 4, 2027, independently of My Engine readiness. Engine Room is in active development and is not publicly available. Prototype screenshots may contain demonstration records; production metrics are dated snapshots. Visit the public platform for the current experience. The application source repository
 is private and is not linked from this portfolio.
 
 Opportunity Engine is a creation of Kinetic Orchard and an independent
@@ -547,7 +547,7 @@ not an official NSCS chapter project.
 
 ### Kinetic Orchard Technologies
 
-Kinetic Orchard is the independent founding initiative behind Opportunity Engine and the planned Living Orchard experience. The portfolio includes the founding website, identity and ecosystem architecture case study, including its Development Pulse and Development Observatory. The site is live; My Engine and the Orchard experience retain their separate development statuses.
+Kinetic Orchard is the independent founding initiative behind Opportunity Engine and the planned Living Orchard experience. The portfolio includes the founding website, identity and ecosystem architecture case study, including its Development Pulse and Development Observatory. The founding site is live; three December 30 release-candidate captures document its accepted local ecosystem synchronization. Engine Room and My Engine remain in active development and are not publicly available, while The Living Orchard remains in planning. Earlier production captures and approved concept artwork are retained.
 
 - [Visit Kinetic Orchard](https://kineticorchard.com)
 - [Kinetic Orchard Case Study](projects/kinetic-orchard/index.html)
@@ -620,7 +620,9 @@ jaappleman.github.io/
 ├── images/ (existing portfolio and project artwork)
 │   ├── brand/ (approved project identity and concept artwork)
 │   ├── oe-production/ (dated production screenshots)
-│   └── ko-production/ (dated founding website screenshots)
+│   ├── ko-production/ (dated founding website screenshots)
+│   ├── oe-release-candidate/ (dated local Opportunity Engine captures)
+│   └── ko-release-candidate/ (dated local Kinetic Orchard captures)
 ├── assets/ (existing résumé and supporting documents)
 └── README.md
 ```
